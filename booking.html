@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عيادة النور - الحجز</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>عيادة النور</h1>
+    <p>رعاية طبية متكاملة تجمع بين الخبرة والاهتمام الإنساني لراحة بالك وصحة عائلتك.</p>
+    <nav class="navbar">
+      <a href="index.html">الرئيسية</a>
+      <a href="doctors.html">الأطباء</a>
+      <a href="booking.html" class="active">الحجز</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>الحجز</h2>
+      <form id="bookingForm">
+        <input type="text" id="patientName" placeholder="الاسم الكامل" required>
+        <input type="tel" id="phone" placeholder="رقم الهاتف" required>
+        <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+        <select id="doctor" required>
+          <option value="">اختر الطبيب</option>
+          <option value="د. أحمد المنصور - طب عام وباطنية">د. أحمد المنصور - طب عام وباطنية</option>
+          <option value="د. سارة الحسن - طب الأطفال">د. سارة الحسن - طب الأطفال</option>
+          <option value="د. كريم العلي - طب الأسنان">د. كريم العلي - طب الأسنان</option>
+        </select>
+        <input type="date" id="date" required>
+        <button type="submit" class="btn">تأكيد الحجز</button>
+      </form>
+      <div id="confirmation"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>جميع الحقوق محفوظة &copy; 2026 عيادة النور الطبية</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
